@@ -1,0 +1,44 @@
+#============================================
+# STM32CubeIDE Build Artifacts & Binaries
+#============================================
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.srec
+
+#============================================
+# Intermediate Compiler & Assembler Outputs
+#============================================
+*.o
+*.d
+*.a
+*.su
+*.crl
+*.list
+*.lst
+
+#============================================
+# IDE & System Temporary Files
+#============================================
+.settings/
+.metadata/
+*.launch
+*.log
+*.bak
+
+#============================================
+# Debug configurations
+#============================================
+*.jlink
+*.ulink
+*.stlink
+
+#============================================
+# TouchGFX files (if project has touchGFX)
+#============================================
+TouchGFX/generated
+TouchGFX/build
+TouchGFX/simulator/msvs/.vs
